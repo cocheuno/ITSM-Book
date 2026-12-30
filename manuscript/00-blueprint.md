@@ -5,14 +5,14 @@ Dec 30, 2026
 ## Title and argument
 
 **Agentic IT Operations**\
-*Designing, Governing, and Running AI Agents Across ITIL 4, DevOps, and the Service Desk*
+*Designing, Governing, and Running AI Agents Across ITIL, DevOps, and the Service Desk*
 
 Alternative titles:
 
-- *The Agentic Service Desk: Building Governed AI Workflows for ITIL 4 and DevOps*
+- *The Agentic Service Desk: Building Governed AI Workflows for ITIL and DevOps*
 - *Operations with Agents: A Practitioner’s Guide to AI-Driven Service Management*
 
-The argument of the book is that an agent is a new kind of operational actor, so it needs what every other actor in IT operations already has: an identity, a scope, a change record, a service level, and a person who answers for it. ITIL 4 supplies the accountability. DevOps supplies the delivery mechanism. The book joins the two in one Git repository that grows chapter by chapter.
+The argument of the book is that an agent is a new kind of operational actor, so it needs what every other actor in IT operations already has: an identity, a scope, a change record, a service level, and a person who answers for it. ITIL (Version 5) supplies the accountability. DevOps supplies the delivery mechanism. The book joins the two in one Git repository that grows chapter by chapter.
 
 A reader who finishes the book will be able to:
 
@@ -23,12 +23,12 @@ A reader who finishes the book will be able to:
 
 ## Chapters and word targets
 
-The book has 18 chapters and a target of 64,200 words. Targets count prose only. Code, configuration, prompts, and diagrams come on top. Chapters 1 to 17 keep the numbering of the original scope, and Chapter 18 is an added capstone.
+The book has 18 chapters and a target of 64,400 words. Targets count prose only. Code, configuration, prompts, and diagrams come on top. Chapters 1 to 17 keep the numbering of the original scope, and Chapter 18 is an added capstone.
 
 | Ch. | Title | Part | Target words |
 | --- | --- | --- | --- |
 | 1 | From Tickets to Value: The Evolution of ITSM | I | 3,000 |
-| 2 | ITIL 4 in the Age of AI | I | 3,200 |
+| 2 | ITIL (Version 5) in the Age of AI | I | 3,400 |
 | 3 | DevOps, SRE, and Platform Engineering | I | 3,400 |
 | 4 | How LLMs Are Used in ITSM | II | 3,800 |
 | 5 | Designing and Building Agents and Agentic Workflows | II | 4,000 |
@@ -45,7 +45,7 @@ The book has 18 chapters and a target of 64,200 words. Targets count prose only.
 | 16 | GitHub as the Operational Backbone | IV | 4,000 |
 | 17 | Organizational Change Management and Roadmap | IV | 3,300 |
 | 18 | Capstone: One Major Incident, End to End | IV | 3,500 |
-|  | **Total** |  | **64,200** |
+|  | **Total** |  | **64,400** |
 
 Chapter 18 is there because the original scope covers incident and problem management only in pieces, in Chapters 4, 11, and 13. The capstone runs one major incident through every agent in the book, from first alert to permanent fix.
 
@@ -93,39 +93,47 @@ In the detailed contents, bold entries are H2 sections and the entries under the
 
 **Artifacts:** baseline metrics worksheet, outage timeline, automation choice decision table.
 
-### Chapter 2: ITIL 4 in the Age of AI
+### Chapter 2: ITIL (Version 5) in the Age of AI
 
-3,200 words. Uses ITIL 4 as the operating model for agents and shows which practices are ready for automation.
+3,400 words. Uses ITIL (Version 5) as the operating model for agents and shows which practices are ready for automation.
 
-- **2.1 The Service Value System with agents in it**
-  - 2.1.1 Opportunity, demand, and value
-  - 2.1.2 The service value chain: where agents fit in each of the six activities
+- **2.1 The ITIL Value System with agents in it**
+  - 2.1.1 Digital products and services as the unit of management
+  - 2.1.2 The five components: guiding principles, governance, value chain, practices, and continual improvement
   - 2.1.3 Governance and continual improvement as agent controls
-- **2.2 The seven guiding principles as agent design rules**
-  - 2.2.1 Focus on value, and start where you are
-  - 2.2.2 Progress iteratively with feedback
-  - 2.2.3 Collaborate and promote visibility, and think and work holistically
-  - 2.2.4 Keep it simple and practical, then optimize and automate
-- **2.3 The four dimensions applied to an agent**
-  - 2.3.1 Organizations and people: who owns the agent
-  - 2.3.2 Information and technology: data, models, and tools
-  - 2.3.3 Partners and suppliers: the model provider as a supplier
-  - 2.3.4 Value streams and processes: where the agent sits in the flow
-- **2.4 Mapping ITIL practices to automated workflows**
-  - 2.4.1 Scoring a practice: volume, reversibility, data quality, and risk
-  - 2.4.2 The practice-to-agent map used in this book
-  - 2.4.3 Practices that should stay human-led
-- **2.5 A value stream redesigned: restore a payment service**
-  - 2.5.1 The current state at Apex
-  - 2.5.2 The future state with agents and checkpoints
-- **2.6 Moving to ITIL (Version 5)**
-  - 2.6.1 What carries forward: 34 practices, seven principles, four dimensions
-  - 2.6.2 What changes: the eight-activity Product and Service Lifecycle
-  - 2.6.3 The separate AI governance guidance
-- **2.7 Pitfalls and anti-patterns**
-- **2.8 Chapter summary and key takeaways**
+- **2.2 The Product and Service Lifecycle**
+  - 2.2.1 Discover, Design, Acquire, and Build
+  - 2.2.2 Transition, Operate, Deliver, and Support
+  - 2.2.3 Where agents fit in each of the eight activities
+- **2.3 The seven guiding principles as agent design rules**
+  - 2.3.1 Focus on value, and start where you are
+  - 2.3.2 Progress iteratively with feedback
+  - 2.3.3 Collaborate and promote visibility, and think and work holistically
+  - 2.3.4 Keep it simple and practical, then optimize and automate
+- **2.4 The four dimensions applied to an agent**
+  - 2.4.1 Organizations and people: who owns the agent
+  - 2.4.2 Information and technology: data, models, and tools
+  - 2.4.3 Partners and suppliers: the model provider as a supplier
+  - 2.4.4 Value streams and processes: where the agent sits in the flow
+- **2.5 What ITIL says about AI**
+  - 2.5.1 The AI Capability Model: creation, curation, clarification, cognition, communication, and coordination
+  - 2.5.2 Linking each capability to this book’s autonomy ladder
+  - 2.5.3 The ITIL AI Governance guidance
+- **2.6 Mapping ITIL practices to automated workflows**
+  - 2.6.1 Scoring a practice: volume, reversibility, data quality, and risk
+  - 2.6.2 The practice-to-agent map used in this book
+  - 2.6.3 Practices that should stay human-led
+- **2.7 A value stream redesigned: restore a payment service**
+  - 2.7.1 The current state at Apex
+  - 2.7.2 The future state with agents and checkpoints
+- **2.8 Moving from ITIL 4: the Apex transition**
+  - 2.8.1 What carries forward: 34 practices, seven principles, and four dimensions
+  - 2.8.2 What changes: the value system, the lifecycle, and the practice groups
+  - 2.8.3 Working with practice guides that have not been updated yet
+- **2.9 Pitfalls and anti-patterns**
+- **2.10 Chapter summary and key takeaways**
 
-**Artifacts:** practice readiness scoring matrix, practice-to-agent map, value stream maps, ITIL 4 to Version 5 crosswalk.
+**Artifacts:** practice readiness scoring matrix, practice-to-agent map, value stream maps, AI capability to autonomy map, ITIL 4 to Version 5 crosswalk.
 
 ### Chapter 3: DevOps, SRE, and Platform Engineering
 
@@ -257,7 +265,7 @@ In the detailed contents, bold entries are H2 sections and the entries under the
   - 6.6.1 What to record for each decision
   - 6.6.2 Tamper-evident storage and replay
 - **6.7 Compliance mapping**
-  - 6.7.1 ISO/IEC 20000-1 and ISO/IEC 42001
+  - 6.7.1 ISO/IEC 20000-1, ISO/IEC 42001, and ITIL AI Governance
   - 6.7.2 NIST AI RMF and SOC 2
   - 6.7.3 Sector and regional rules: the EU’s DORA regulation and the EU AI Act
   - 6.7.4 One control, many frameworks: the crosswalk
@@ -755,7 +763,9 @@ Each term has one meaning across all chapters. The chapter listed is where the t
 | Term | Meaning in this book | Ch. |
 | --- | --- | --- |
 | Service | A means of enabling value co-creation by helping customers reach outcomes without managing specific costs and risks | 2 |
-| Service Value System (SVS) | The ITIL 4 model of how demand becomes value through principles, governance, the value chain, practices, and continual improvement | 2 |
+| ITIL Value System | The model of how guiding principles, governance, the value chain, practices, and continual improvement work together to create value. ITIL 4 called it the Service Value System | 2 |
+| Product and Service Lifecycle | The eight ITIL activities: Discover, Design, Acquire, Build, Transition, Operate, Deliver, and Support. They are not a fixed sequence | 2 |
+| AI Capability Model | ITIL’s six types of AI capability: creation, curation, clarification, cognition, communication, and coordination | 2 |
 | Practice | A set of organizational resources for performing work. The book never calls a practice a process | 2 |
 | Incident | An unplanned interruption to a service or reduction in its quality | 1 |
 | Major incident | An incident that needs an incident commander and a separate procedure | 11 |
@@ -869,6 +879,23 @@ flowchart TB
 | `comms-agent` | 13 | A3 internal, A2 external |
 | `workforce-agent` | 14 | A1 |
 
+### Agents in the ITIL lifecycle
+
+ITIL (Version 5) names the eight activities. The placement of agents is this book’s own mapping, and Chapter 2 explains it.
+
+| Lifecycle activity | Agents with a main role |
+| --- | --- |
+| Discover | `service-level-agent`, `capacity-agent` |
+| Design | `service-level-agent`, `continuity-agent` |
+| Acquire | `comms-agent` for vendors, `service-level-agent` for contracts |
+| Build | `release-quality-agent`, coding agents in GitHub |
+| Transition | `change-agent`, `impact-agent`, `release-quality-agent` |
+| Operate | `capacity-agent`, `continuity-agent`, `impact-agent` |
+| Deliver | `service-level-agent`, `comms-agent` |
+| Support | `triage-agent`, `knowledge-agent`, `rca-agent`, `comms-agent` |
+
+The `orchestrator` and `workforce-agent` work across all eight.
+
 ### Naming
 
 | Item | Pattern | Example |
@@ -904,7 +931,7 @@ Every agent emits this structure for every decision. Chapter 5 defines the full 
 
 ### Repository
 
-The chapters build one companion codebase. It lives in the ITSM-Book GitHub repository under `apex-agentic-itsm/`, next to the chapter text in `manuscript/`. Each file has one chapter that creates it, and later chapters change it by showing the difference only.
+The chapters build one companion codebase. It lives in the ITSM-Book GitHub repository under apex-agentic-itsm/, next to the chapter text in manuscript/. Each file has one chapter that creates it, and later chapters change it by showing the difference only.
 
 ```text
 apex-agentic-itsm/
@@ -943,9 +970,11 @@ Checked on December 30, 2026. Each will be checked again when its chapter is wri
 
 | Fact | Effect on the book | Source |
 | --- | --- | --- |
-| ITIL (Version 5) arrived in early 2026. It keeps the 34 practice names, seven principles, and four dimensions, and replaces the six-activity value chain with eight lifecycle activities. ITIL 4 remains available, with no retirement date announced | ITIL 4 stays the base, with a bridge in section 2.6 | [InvGate](https://blog.invgate.com/itil-5-what-changes), [PeopleCert](https://www.peoplecert.org/Global/FAQs-Redesign/FAQ-DROPDOWN/ITIL-FAQ-Old) |
+| ITIL (Version 5) arrived in early 2026. It keeps the 34 practice names, seven principles, and four dimensions, and renames the Service Value System the ITIL Value System, and replaces the six-activity value chain with eight lifecycle activities. ITIL 4 remains available in parallel | Version 5 is the base throughout. Section 2.8 helps readers who come from ITIL 4 | [InvGate](https://blog.invgate.com/itil-5-what-changes), [PeopleCert](https://www.peoplecert.org/Global/FAQs-Redesign/FAQ-DROPDOWN/ITIL-FAQ-Old) |
 | Microsoft no longer maintains AutoGen and points users to Microsoft Agent Framework, which reached 1.0 in April 2026 | Section 15.4 compares the successor and covers migration from AutoGen | [AutoGen repository](https://github.com/microsoft/autogen), [Microsoft](https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-version-1-0/) |
 | GitHub Agentic Workflows became generally available on October 28, 2026 | Section 16.6 treats it as a production option | [GitHub](https://blog.github.com/changelog/2026-10-28-github-agentic-workflows-generally-available/) |
 | The 2026-07-28 MCP specification made the protocol core stateless | Chapters 5 and 15 use this version | [MCP blog](https://blog.modelcontextprotocol.io/posts/2026-07-28/) |
 | OWASP published its Top 10 for Agentic Applications in December 2025 | It is the threat model in section 6.3 | [OWASP](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) |
 | Regulation (EU) 2026/1744 moved the EU AI Act’s Annex III high-risk obligations to December 2, 2027 | Section 6.7 uses the new dates | [ActuIA](https://www.actuia.com/en/news/ai-act-obligations-in-force-and-delays-under-omnibus-2026-1744/) |
+
+The ITIL AI Capability Model comes from PeopleCert’s [AI governance white paper](https://www.itil.com/-/media/itilsite/site-assets/documents/itil-ai-governance/itil-ai-governance-white-paper-2025.pdf). The individual ITIL practice guides are still being updated for Version 5, and sources disagree on whether that finishes in [2026](https://itsm.tools/itil-version-5-explained-key-changes-lifecycle-ai-governance/) or [2027](https://www.itoc360.com/itil-5-incident-management/). Where a guide has not been updated, the chapter uses the ITIL 4 edition and says so.

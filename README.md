@@ -1,6 +1,6 @@
 # Agentic IT Operations
 
-*Designing, Governing, and Running AI Agents Across ITIL 4, DevOps, and the Service Desk*
+*Designing, Governing, and Running AI Agents Across ITIL, DevOps, and the Service Desk*
 
 A practitioner's book on running IT service management with LLMs and governed agents.
 
